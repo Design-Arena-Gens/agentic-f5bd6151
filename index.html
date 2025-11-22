@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#7c3aed" />
+    <title>Carte d'anniversaire ? TAHA</title>
+    <meta name="description" content="Joyeux anniversaire, TAHA ! Une carte anim?e et festive rien que pour toi." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+    <main class="site">
+      <div class="background">
+        <div class="gradient"></div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="balloons" aria-hidden="true">
+          <div class="balloon b1"></div>
+          <div class="balloon b2"></div>
+          <div class="balloon b3"></div>
+          <div class="balloon b4"></div>
+        </div>
+      </div>
+
+      <section class="card" aria-label="Carte d'anniversaire pour TAHA">
+        <div class="card-face card-front" role="button" tabindex="0" id="card-toggle" aria-pressed="false" aria-controls="message">
+          <div class="ribbon">Pour</div>
+          <h1 class="title">TAHA</h1>
+          <p class="subtitle">Joyeux anniversaire ?</p>
+          <div class="cta">
+            <button id="open-button" class="btn primary">Ouvrir la carte</button>
+          </div>
+        </div>
+
+        <div class="card-face card-back" id="message" hidden>
+          <h2>Joyeux anniversaire, TAHA ! ??</h2>
+          <p class="message">
+            Que cette nouvelle ann?e t'apporte de grandes joies, des r?ussites inspirantes
+            et des moments inoubliables avec ceux que tu aimes. Continue d'illuminer le monde
+            par ton ?nergie et ta passion. Profite de chaque instant aujourd'hui ? c?est TA journ?e !
+          </p>
+          <div class="actions">
+            <button class="btn secondary" id="confetti-button">Lancer les confettis</button>
+            <button class="btn ghost" id="flip-button">Retourner la carte</button>
+          </div>
+          <div class="signature">Avec toute mon amiti? ??</div>
+        </div>
+      </section>
+
+      <footer class="footnote" aria-hidden="true">
+        Fabriqu? avec amour ? Joyeux anniversaire, TAHA
+      </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+    <script src="./main.js" defer></script>
+  </body>
+  </html>
+
